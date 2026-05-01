@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/us-trip-planner/static/css/main.7b6a3afd.css",
-    "main.js": "/us-trip-planner/static/js/main.f7770b71.js",
+    "main.css": "/us-trip-planner/static/css/main.1671a9cc.css",
+    "main.js": "/us-trip-planner/static/js/main.2f77b9de.js",
     "static/js/453.10ba9e70.chunk.js": "/us-trip-planner/static/js/453.10ba9e70.chunk.js",
     "index.html": "/us-trip-planner/index.html",
-    "main.7b6a3afd.css.map": "/us-trip-planner/static/css/main.7b6a3afd.css.map",
-    "main.f7770b71.js.map": "/us-trip-planner/static/js/main.f7770b71.js.map",
+    "main.1671a9cc.css.map": "/us-trip-planner/static/css/main.1671a9cc.css.map",
+    "main.2f77b9de.js.map": "/us-trip-planner/static/js/main.2f77b9de.js.map",
     "453.10ba9e70.chunk.js.map": "/us-trip-planner/static/js/453.10ba9e70.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.7b6a3afd.css",
-    "static/js/main.f7770b71.js"
+    "static/css/main.1671a9cc.css",
+    "static/js/main.2f77b9de.js"
   ]
 }
