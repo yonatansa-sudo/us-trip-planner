@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/us-trip-planner/static/css/main.6a487908.css",
+    "main.js": "/us-trip-planner/static/js/main.bb2be8b9.js",
+    "static/js/453.10ba9e70.chunk.js": "/us-trip-planner/static/js/453.10ba9e70.chunk.js",
+    "index.html": "/us-trip-planner/index.html",
+    "main.6a487908.css.map": "/us-trip-planner/static/css/main.6a487908.css.map",
+    "main.bb2be8b9.js.map": "/us-trip-planner/static/js/main.bb2be8b9.js.map",
+    "453.10ba9e70.chunk.js.map": "/us-trip-planner/static/js/453.10ba9e70.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6a487908.css",
+    "static/js/main.bb2be8b9.js"
+  ]
+}
